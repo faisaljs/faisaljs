@@ -1,67 +1,84 @@
 <div align="center">
 
-<img src="./ascii.svg" width="460" alt="Fiasal"/>
-
-<img src="./stats.svg" width="620" alt="Contributions in the last year"/>
-
-[portfolio](https://faisaljs.github.io) &nbsp;·&nbsp;
-[instagram](https://www.instagram.com/faisaljsz)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/hero.svg">
+  <img width="100%" src="./assets/light/hero.svg" alt="Shah Faisal — Full Stack Developer">
+</picture>
 
 </div>
 
-<img src="./hd-about.svg" width="620" alt="about"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/about.svg">
+  <img width="100%" src="./assets/light/headings/about.svg" alt="About">
+</picture>
 
-> Student, Developer. Founder of [Leaf-Devs](https://github.com/leaf-devs), a dev community<br>
-> built around the process of turning ideas into real things.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/about.svg">
+  <img width="100%" src="./assets/light/about.svg" alt="Building software, APIs, applications, automation, and developer tools. I'm Shah Faisal, a developer focused on Python, JavaScript, TypeScript, and building practical software projects.">
+</picture>
 
-I build Websites, Applications, Bots and the tooling around them. Most of what I ship lives inside<br>
-[Leaf-Devs](https://github.com/leaf-devs), from concept to commit.<br>
-Also deep into Minecraft plugin/mod development and open-source bot infrastructure.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stats.svg">
+  <img width="100%" src="./assets/light/stats.svg" alt="GitHub statistics">
+</picture>
 
-<img src="./hd-stack.svg" width="620" alt="stack"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/projects.svg">
+  <img width="100%" src="./assets/light/headings/projects.svg" alt="Projects">
+</picture>
 
-<samp>c &nbsp; python &nbsp; java &nbsp; node &nbsp; postgresql &nbsp; mongodb &nbsp; docker &nbsp; git &nbsp; linux</samp>
-
-<img src="./hd-projects.svg" width="620" alt="projects"/>
-
-**[Groove-Music](https://github.com/faisaljs/Groove-Music)** &nbsp;·&nbsp; <samp>javascript, discord.js</samp><br>
-Music bot built on Discord's Components V2. The flagship bot of Eleone Hub,<br>
-Premium music, and actively maintained.
-
-**[InstaGrab](https://github.com/faisaljs/InstaGrab)** &nbsp;·&nbsp; <samp>kotlin, yt-dlp</samp><br>
-A privacy-friendly Android app for downloading public Instagram reels, photos, videos, and carousel posts.<br>
-powered by yt-dlp and kotlin.
-
-**[Python-Codes](https://github.com/faisaljs/Python-Codes)** &nbsp;·&nbsp; <samp>python, codes</samp><br>
-A community-driven collection of Python projects, exercises, mini-projects, tools,<br>
-and useful examples for learning, practicing, and building with Python.
-
-**[C-Cpp-Codes](https://github.com/faisaljs/C-Cpp-Codes)** &nbsp;·&nbsp; <samp>c, cpp</samp><br>
-A community-driven collection of C and C++ code, exercises, mini-projects,<br>
-and useful examples for learning and practicing C/C++.
-
-<img src="./hd-stats.svg" width="620" alt="stats"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/studio.svg">
+  <img width="100%" src="./assets/light/studio.svg" alt="Shah Faisal's projects: Moviebox-API, AniKoKo, AnyFilm-app, InstaGrab, Groove-Music, Python-Codes">
+</picture>
 
 <div align="center">
 
-<img src="./streak.svg" width="620" alt="Current and longest streak"/>
-
-<img src="./langs.svg" width="620" alt="Top languages by bytes and by repo"/>
-
-<img src="./year.svg" width="620" alt="The last year, one character per day"/>
+<a href="https://github.com/faisaljs/Moviebox-API" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/Moviebox-API.svg">
+    <img width="49%" src="./assets/light/projects/Moviebox-API.svg" alt="Moviebox-API — REST API for moviebox.ph">
+  </picture>
+</a>
+<a href="https://github.com/faisaljs/AniKoKo" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/AniKoKo.svg">
+    <img width="49%" src="./assets/light/projects/AniKoKo.svg" alt="AniKoKo — Hindi-dub anime aggregator">
+  </picture>
+</a>
+<a href="https://github.com/faisaljs/AnyFilm-app" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/AnyFilm-app.svg">
+    <img width="49%" src="./assets/light/projects/AnyFilm-app.svg" alt="AnyFilm-app — Android entertainment app">
+  </picture>
+</a>
+<a href="https://github.com/faisaljs/InstaGrab" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/InstaGrab.svg">
+    <img width="49%" src="./assets/light/projects/InstaGrab.svg" alt="InstaGrab — Instagram content downloader">
+  </picture>
+</a>
+<a href="https://github.com/faisaljs/Groove-Music" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/Groove-Music.svg">
+    <img width="49%" src="./assets/light/projects/Groove-Music.svg" alt="Groove-Music — Discord music bot">
+  </picture>
+</a>
+<a href="https://github.com/faisaljs/Python-Codes" target="_blank">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/projects/Python-Codes.svg">
+    <img width="49%" src="./assets/light/projects/Python-Codes.svg" alt="Python-Codes — Open-source Python projects and learning resources">
+  </picture>
+</a>
 
 </div>
 
-<img src="./hd-about-this-page.svg" width="620" alt="about this page"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/headings/stack.svg">
+  <img width="100%" src="./assets/light/headings/stack.svg" alt="Tech stack">
+</picture>
 
-No third-party widgets. No stats cards that go down at 2am. Every graphic<br>
-on this page is generated by [this repo](.github/workflows/stats.yml), pulling<br>
-straight from the GitHub API once a day and committing only what changed.
-
-Built it this way because I got tired of profiles that break. If you want the<br>
-same setup, everything is here: the scripts, the fonts, the workflow. Fork it,<br>
-swap in your username, push. Takes about ten minutes.
-
-The stats workflow uses GitHub's built-in Actions token. To include private activity,<br>
-enable **Private contributions** under your GitHub profile's **Contribution settings**.<br>
-GitHub then exposes anonymized private contribution counts to the profile calendar.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/dark/stack.svg">
+  <img width="100%" src="./assets/light/stack.svg" alt="Python, TypeScript, JavaScript, Node.js, Discord.js, Next.js, PostgreSQL, Redis, Docker, and AI tools">
+</picture>
