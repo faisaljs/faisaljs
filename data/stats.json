@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "pages": {
     "github": {
-      "Public repos": "10",
-      "Stars": "70",
+      "Public repos": "11",
+      "Stars": "72",
       "Followers": "18",
       "AniKoKo stars": "6",
       "AnyFilm-app stars": "5",
@@ -16,12 +16,13 @@
       "Groove-Music stars": "11",
       "InstaGrab stars": "4",
       "leafshow stars": "4",
-      "Moviebox-API stars": "22",
+      "Moviebox-API stars": "24",
       "PyLauncher stars": "3",
       "Python-Codes stars": "5",
       "Scurz-FPS-Plus stars": "4",
       "shimeji-ee stars": "4",
-      "Eleone-Bot stars": "2"
+      "Eleone-Bot stars": "2",
+      "RustBook stars": "0"
     }
   }
 }
