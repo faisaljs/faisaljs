@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "pages": {
     "github": {
-      "Public repos": "11",
-      "Stars": "72",
+      "Public repos": "12",
+      "Stars": "73",
       "Followers": "18",
       "AniKoKo stars": "6",
       "AnyFilm-app stars": "5",
@@ -22,7 +22,8 @@
       "Scurz-FPS-Plus stars": "4",
       "shimeji-ee stars": "4",
       "Eleone-Bot stars": "2",
-      "RustBook stars": "0"
+      "RustBook stars": "0",
+      "Moviebox-RAPI stars": "1"
     }
   }
 }
